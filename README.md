@@ -24,7 +24,7 @@ A simple and responsive Real-Time Search Filter built using HTML, CSS, and JavaS
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/real-time-srch-filter.git
+https://github.com/salih-x-tech/real-time-srch-filter.git
 ```
 
 2. Open `index.html`
